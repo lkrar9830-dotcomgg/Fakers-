@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="صفحة هبوط احترافية لخدمتك أو متجرك — تصميم سريع، تحويلات عالية، ونموذج تواصل." />
+  <title>اسم المنتج أو الخدمة — صفحة هبوط</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="اسم المنتج أو الخدمة — صفحة هبوط">
+  <meta property="og:description" content="صفحة هبوط احترافية لخدمتك أو متجرك — تصميم سريع، تحويلات عالية، ونموذج تواصل.">
+  <meta property="og:image" content="YOUR_LOGO.png">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#ff6b3d;
+      --muted:#94a3b8;
+      --text:#e6eef8;
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      --container:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg),#071027 140%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* Layout */
+    .wrap{max-width:var(--container);margin:32px auto;padding:24px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:46px;height:46px;object-fit:contain;border-radius:10px;background:var(--glass);padding:6px}
+    .brand h1{font-size:18px;margin:0;font-weight:700}
+
+    nav{display:flex;gap:16px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .btn{display:inline-block;padding:10px 18px;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(255,107,61,0.18)}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;color:var(--muted)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 440px;gap:28px;align-items:center;margin-top:18px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:var(--radius);backdrop-filter: blur(6px);box-shadow: 0 10px 40px rgba(2,6,23,0.6)}
+    .kicker{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:0.6px;margin-bottom:10px}
+    .title{font-size:34px;margin:6px 0 12px;line-height:1.05}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .features{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+    .feature{background:var(--card);padding:10px 14px;border-radius:10px;color:var(--muted);font-weight:600;font-size:13px}
+
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .primary-cta{padding:12px 18px;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;border:none;cursor:pointer}
+    .secondary-cta{padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text);cursor:pointer}
+
+    /* Mockup / card right */
+    .mockup{background:linear-gradient(180deg,#07102a 0%, #081428 100%);border-radius:18px;padding:18px;box-shadow: inset 0 1px 0 rgba(255,255,255,0.02);}
+    .mockup .phone{width:100%;height:420px;background:linear-gradient(180deg,#081b2b,#061026);border-radius:14px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    .mockup .phone img{max-width:86%;max-height:86%;border-radius:10px;object-fit:cover}
+
+    /* Sections */
+    section{margin-top:36px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px}
+    .card h3{margin:0 0 8px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Testimonials */
+    .testimonials{display:flex;gap:12px;flex-wrap:wrap}
+    .testimonial{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:16px;border-radius:12px;flex:1 1 300px}
+
+    /* Pricing */
+    .pricing{display:flex;gap:18px;align-items:stretch;flex-wrap:wrap}
+    .plan{background:var(--card);padding:18px;border-radius:12px;flex:1 1 240px}
+    .price{font-size:28px;font-weight:800;margin:6px 0}
+
+    /* Footer / form */
+    footer{margin-top:40px;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent)}
+    form{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+    input,textarea,select{
+      background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:10px;color:var(--text);outline:none
+    }
+    textarea{grid-column:1/-1;min-height:110px;resize:vertical}
+    .note{font-size:13px;color:var(--muted)}
+
+    /* small screens */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;gap:18px}
+      .mockup .phone{height:300px}
+      .grid-3{grid-template-columns:1fr}
+      form{grid-template-columns:1fr}
+    }
+    @media (max-width:420px){
+      .title{font-size:26px}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+    }
+
+    /* accessibility focus */
+    a:focus,button:focus,input:focus,textarea:focus{outline:3px solid rgba(255,107,61,0.14);outline-offset:2px}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="brand">
+        <img src="YOUR_LOGO.png" alt="شعار الموقع">
+        <h1>اسم المنتج أو الخدمة</h1>
+      </div>
+      <nav aria-label="روابط">
+        <a href="#features">المزايا</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#testimonials">آراء العملاء</a>
+        <a class="btn" href="#contact">احصل على عرض</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-card" aria-labelledby="hero-title">
+        <div class="kicker">إطلاق سريع • تحويلات أعلى</div>
+        <h2 id="hero-title" class="title">حوّل الزوّار إلى عملاء بسرعة — بدون تعقيدات</h2>
+        <p class="lead">تصميم صفحة هبوط احترافية مُحسّنة للموبايل وسهلة التخصيص. مثالية للمنتجات، التطبيقات، أو جمع بيانات العملاء.</p>
+
+        <div class="features" aria-hidden="false">
+          <div class="feature">استجابة كاملة</div>
+          <div class="feature">تحسين سرعة</div>
+          <div class="feature">نموذج تواصل ذكي</div>
+        </div>
+
+        <div class="cta-row">
+          <button class="primary-cta" id="openContact">احجز عرضًا الآن</button>
+          <a class="secondary-cta" href="#pricing">اطّلع على الأسعار</a>
+        </div>
+
+        <p class="muted" style="margin-top:12px">أو اتصل بنا عبر <strong>hello@yourdomain.com</strong></p>
+      </div>
+
+      <aside class="mockup" aria-label="معاينة">
+        <div class="phone" role="img" aria-label="معاينة التطبيق">
+          <!-- ضع صورة أو تصميم معاينة هنا -->
+          <img src="https://via.placeholder.com/380x700.png?text=معاينة+المنتج" alt="معاينة المنتج">
+        </div>
+      </aside>
+    </div>
+
+    <!-- ميزات -->
+    <section id="features">
+      <div class="grid-3">
+        <div class="card">
+          <h3>تحويل أعلى</h3>
+          <p class="muted">نسخ مُوجَّه، CTA واضح، وتصميم يُسهِم في زيادة معدّل التحويل.</p>
+        </div>
+        <div class="card">
+          <h3>سرعة تحميل</h3>
+          <p class="muted">هيكلية خفيفة وموارد قليلة لتحميل سريع على الأجهزة البطيئة.</p>
+        </div>
+        <div class="card">
+          <h3>سهولة التخصيص</h3>
+          <p class="muted">قابل للتعديل بالكامل: ألوان، نصوص، صور، ونماذج.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- شهادات -->
+    <section id="testimonials">
+      <h2 style="margin-bottom:12px">آراء العملاء</h2>
+      <div class="testimonials">
+        <div class="testimonial">
+          <p><strong>مريم ع.</strong></p>
+          <p class="muted">"زدنا المبيعات بنسبة 38% خلال أول شهر بعد إطلاق الصفحة — تصميم رائع وسهل التعديل."</p>
+        </div>
+        <div class="testimonial">
+          <p><strong>علي ح.</strong></p>
+          <p class="muted">"فرق كبير في جودة العملاء المحتملين — النموذج بسيط وجميل."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- تسعير -->
+    <section id="pricing">
+      <h2 style="margin-bottom:12px">خطط مرنة</h2>
+      <div class="pricing">
+        <div class="plan">
+          <h3>أساسي</h3>
+          <div class="price">$49</div>
+          <p class="muted">صفحة هبوط واحدة + تحديثات بسيطة</p>
+          <div style="margin-top:12px"><button class="btn">اختيار</button></div>
+        </div>
+
+        <div class="plan">
+          <h3>احترافي</h3>
+          <div class="price">$129</div>
+          <p class="muted">تصميم مخصّص + نموذج متقدم + 1 شهر دعم</p>
+          <div style="margin-top:12px"><button class="btn">اختيار</button></div>
+        </div>
+
+        <div class="plan">
+          <h3>مؤسّسي</h3>
+          <div class="price">تواصل معنا</div>
+          <p class="muted">حلول مُكاملة، تكامل مع CRM، وتهيئة حملات.</p>
+          <div style="margin-top:12px"><button class="btn">محادثة</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- نموذج تواصل -->
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" style="margin-bottom:12px">تواصل معنا</h2>
+      <div class="card" style="padding:18px;">
+        <form id="contactForm" novalidate>
+          <input type="text" id="name" name="name" placeholder="الاسم الكامل" required aria-required="true">
+          <input type="email" id="email" name="email" placeholder="البريد الإلكتروني" required aria-required="true">
+          <input type="tel" id="phone" name="phone" placeholder="رقم الهاتف (اختياري)">
+          <select name="service" id="service" aria-label="الخدمة">
+            <option value="">اختر الخدمة المطلوبة</option>
+            <option>صفحة هبوط أساسية</option>
+            <option>تصميم مخصّص</option>
+            <option>تكامل وتسويق</option>
+          </select>
+          <textarea id="message" name="message" placeholder="أخبرنا عن متطلباتك..." required></textarea>
+
+          <div style="display:flex;gap:10px;align-items:center;grid-column:1/-1">
+            <button type="submit" class="btn">أرسل الطلب</button>
+            <div class="note">نرد عادةً خلال يوم عمل واحد. لا تشارك معلومات حساسة هنا.</div>
+          </div>
+
+          <div id="formStatus" role="status" aria-live="polite" style="grid-column:1/-1;margin-top:8px"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center">
+        <div>
+          <strong>اسم المنتج أو الخدمة</strong>
+          <div class="muted">© <span id="year"></span> كل الحقوق محفوظة</div>
+        </div>
+        <div class="muted">العنوان • سياسة الخصوصية • شروط الاستخدام</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // سنة تلقائية
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // فتح نموذج عند الضغط على CTA
+    document.getElementById('openContact').addEventListener('click', function(){
+      document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+      document.getElementById('name').focus();
+    });
+
+    // نموذج مع تحقق بسيط وإرسال وهمي (استبدل هذا الجزء بعملية إرسال حقيقية)
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.textContent = '';
+      // تحقق بسيط
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+      if(!name || !email || !message){
+        status.textContent = 'يرجى ملء الحقول المطلوبة (الاسم، البريد، والرسالة).';
+        status.style.color = '#ffbaba';
+        return;
+      }
+      // عرض تحميل
+      const submitBtn = form.querySelector('button[type="submit"]');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'جاري الإرسال...';
+
+      try {
+        // هنا يمكنك استبدال الكود لاستدعاء endpoint حقيقي مثل Formspree أو API خاص بك.
+        // مثال لاستدعاء Formspree:
+        // await fetch('https://formspree.io/f/your-id', { method:'POST', body: new FormData(form) });
+
+        // محاكاة تأخير بسيط
+        await new Promise(r => setTimeout(r, 900));
+
+        status.textContent = 'تم استلام طلبك بنجاح! سنتواصل معك قريباً.';
+        status.style.color = 'lightgreen';
+        form.reset();
+      } catch (err){
+        console.error(err);
+        status.textContent = 'حدث خطأ أثناء الإرسال، جرّب لاحقاً.';
+        status.style.color = '#ffbaba';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'أرسل الطلب';
+      }
+    });
+
+    // تحسينات صغيرة: تسهيل التنقل عبر الروابط
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+</body>
+</html>
